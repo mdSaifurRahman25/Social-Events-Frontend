@@ -65,6 +65,19 @@ The app runs at http://localhost:3000. Start the [backend](https://social-events
 
 Create a `.env` file in the project root:
 
+## Images 
+<img width="1545" height="787" alt="kindred1" src="https://github.com/user-attachments/assets/e92a0a44-95d2-48bc-ac7e-2d5ee6314632" />  
+<img width="1242" height="686" alt="kindred2" src="https://github.com/user-attachments/assets/160c8008-6873-40ed-b2c0-6e86e05d3d91" />
+<img width="883" height="705" alt="kindred3" src="https://github.com/user-attachments/assets/e2899ba5-168e-4078-a7ad-62c545149c8a" /> 
+<img width="646" height="840" alt="kindred4" src="https://github.com/user-attachments/assets/698eaa48-4f55-4b91-863a-8ed9c296918c" />
+<img width="1084" height="678" alt="kindred5" src="https://github.com/user-attachments/assets/4df76e75-b92f-41f1-8465-297fa97954c5" />
+
+
+
+
+
+
+
 | Variable | Description |
 |---|---|
 | `BETTER_AUTH_URL` | Public URL of this app (for example `http://localhost:3000`) |
